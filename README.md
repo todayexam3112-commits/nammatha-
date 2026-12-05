@@ -4,19 +4,19 @@
 
 <br/>
 
-[**About**](#about) · [**Case Files**](#case-files) · [**Arsenal**](#arsenal) · [**Roadmap**](#roadmap) · [**Contact**](#contact)
-
-<img src="https://komarev.com/ghpvc/?username=sachidanand2&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="views" />
-<img src="https://img.shields.io/github/followers/sachidanand2?style=for-the-badge&color=bf91f3&label=FOLLOWERS&logo=github&logoColor=white" alt="followers" />
+<img src="https://komarev.com/ghpvc/?username=sachidanand2&style=for-the-badge&color=00f0ff&label=PROFILE+VIEWS" alt="views" />
+<img src="https://img.shields.io/github/followers/sachidanand2?style=for-the-badge&color=ff2bd6&label=FOLLOWERS&logo=github&logoColor=white" alt="followers" />
+<img src="https://img.shields.io/badge/FOCUS-SOC%20%26%20BLUE%20TEAM-39ff14?style=for-the-badge" alt="focus" />
+<img src="https://img.shields.io/badge/LOCATION-COIMBATORE-ffd400?style=for-the-badge" alt="location" />
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## About
+<img src="assets/h_about.svg" width="100%" alt="About" />
 
 <div align="center">
-<img src="assets/terminal.svg" alt="terminal intro" width="100%" />
+<img src="assets/terminal.svg" alt="Terminal intro" width="100%" />
 </div>
 
 <br/>
@@ -30,7 +30,7 @@ I'm a Computer Science student in Coimbatore working towards a **SOC Analyst** r
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Case Files
+<img src="assets/h_cases.svg" width="100%" alt="Case Files" />
 
 | Case | Focus | Tools | Status |
 | :-- | :-- | :-- | :-: |
@@ -45,7 +45,7 @@ I'm a Computer Science student in Coimbatore working towards a **SOC Analyst** r
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Arsenal
+<img src="assets/h_arsenal.svg" width="100%" alt="Arsenal" />
 
 <table>
 <tr>
@@ -99,20 +99,39 @@ I'm a Computer Science student in Coimbatore working towards a **SOC Analyst** r
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Roadmap
+<img src="assets/h_lab.svg" width="100%" alt="Threat Lab" />
+
+<div align="center">
+<table>
+<tr>
+<td width="50%"><img src="assets/radar.svg" alt="Animated threat radar" width="100%" /></td>
+<td width="50%"><img src="assets/portscan.svg" alt="Animated port scan visual" width="100%" /></td>
+</tr>
+</table>
+</div>
+
+<img src="assets/network.svg" alt="Animated network traffic: legitimate packets pass, malicious ones are blocked, logs flow to the SIEM" width="100%" />
+
+<img src="assets/killchain.svg" alt="The Cyber Kill Chain animated" width="100%" />
+
+<sub>🎨 The animations above are visuals I built for this profile. The radar and port scan are illustrations, not real scan data.</sub>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h_roadmap.svg" width="100%" alt="Roadmap" />
 
 ```mermaid
 flowchart LR
     A["<b>1. Foundations</b><br/>Networking · Python · Linux"]:::done --> B["<b>2. Hands-on</b><br/>Wireshark · Nmap · Home Lab"]:::now --> C["<b>3. Certifications</b><br/>Security+ · CEH"]:::next --> D["<b>4. Goal</b><br/>SOC Analyst"]:::goal
-    classDef done fill:#0f2a1d,stroke:#27c93f,color:#d1fae5,stroke-width:2px;
-    classDef now fill:#0c2340,stroke:#38bdf8,color:#e0f2fe,stroke-width:2px;
-    classDef next fill:#241a3d,stroke:#bf91f3,color:#f3e8ff,stroke-width:2px;
-    classDef goal fill:#3b1d1d,stroke:#f87171,color:#fee2e2,stroke-width:2px;
+    classDef done fill:#0f2a1d,stroke:#39ff14,color:#d1fae5,stroke-width:2px;
+    classDef now fill:#0c2340,stroke:#00f0ff,color:#e0f2fe,stroke-width:2px;
+    classDef next fill:#2a1445,stroke:#ff2bd6,color:#fce7f3,stroke-width:2px;
+    classDef goal fill:#3b2a0a,stroke:#ffd400,color:#fef9c3,stroke-width:2px;
 ```
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Background
+<img src="assets/h_bg.svg" width="100%" alt="Background" />
 
 <details>
 <summary><b>💼 Experience</b></summary>
@@ -162,16 +181,16 @@ flowchart LR
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Contact
+<img src="assets/h_contact.svg" width="100%" alt="Contact" />
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/sachidanand-s-cyber"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/sachidanand2"><img src="https://img.shields.io/badge/GitHub-sachidanand2-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/sachidanand2/portfolio"><img src="https://img.shields.io/badge/Portfolio-View-38bdae?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/sachidanand2/portfolio"><img src="https://img.shields.io/badge/Portfolio-View-ff2bd6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 
 <br/><br/>
 
-<sub>🔐 <i>Secure today, scale tomorrow.</i></sub>
+<img src="assets/footer.svg" alt="Stay curious. Stay secure." width="100%" />
 
 </div>
